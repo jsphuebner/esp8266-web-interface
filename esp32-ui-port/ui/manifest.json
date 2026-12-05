@@ -1,0 +1,13 @@
+{
+  "name": "OpenInverter Console",
+  "short_name": "Inverter",
+  "description": "OpenInverter web management console",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090e",
+  "theme_color": "#0b0f15",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

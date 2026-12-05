@@ -35,6 +35,8 @@ This repository hosts the source code for the Web Interface for the Huebner inve
 
 It is written with the Arduino development environment and libraries.
 
+A newer, alternative interface is in [esp32-ui-port/](esp32-ui-port/): wjcloudy's ESP32 web interface trimmed to run on the ESP8266, with its own build and flashing instructions. It does not replace anything in this directory.
+
 # Usage
 To use the web interface 2 things are needed :
 * You need to have a computer on the same WiFi network as the board,
