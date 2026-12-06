@@ -1,0 +1,5 @@
+# Build output and generated files: rebuild with PlatformIO or tools/*.py
+.pio/
+data/
+release/
+test/node_modules/
